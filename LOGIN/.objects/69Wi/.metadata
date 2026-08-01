@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Chrome Test site with log-in  Web Scraper Test Sites",
+  "Type": "App",
+  "Id": "69WiPxTCP0y7l_dfhVRGAw",
+  "Reference": "2cWgs1_qzEGqAWubIXl2xA/69WiPxTCP0y7l_dfhVRGAw",
+  "Created": "2026-07-16T05:55:34.456888Z",
+  "Updated": "2026-07-16T05:55:34.456888Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

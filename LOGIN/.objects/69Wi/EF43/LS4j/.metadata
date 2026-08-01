@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Chrome Test site with log-in  Web Scraper Tes",
+  "Type": "Screen",
+  "Id": "LS4jOWQ3R0SaaFLse296zA",
+  "Reference": "2cWgs1_qzEGqAWubIXl2xA/LS4jOWQ3R0SaaFLse296zA",
+  "ParentRef": "2cWgs1_qzEGqAWubIXl2xA/EF43EZwWGUq3PnXY5gx7YQ",
+  "Created": "2026-07-16T05:55:34.5848617Z",
+  "Updated": "2026-07-16T05:55:34.5848617Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

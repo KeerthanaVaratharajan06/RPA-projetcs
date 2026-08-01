@@ -1,0 +1,6 @@
+{
+  "Name": "flow chart",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}

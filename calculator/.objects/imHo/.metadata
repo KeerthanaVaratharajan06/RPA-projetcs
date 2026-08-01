@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Use Application ",
+  "Type": "App",
+  "Id": "imHoAEOt3U-W8Kw8y_iBNA",
+  "Reference": "dD2oH3EcCEivTVMhAcd2AQ/imHoAEOt3U-W8Kw8y_iBNA",
+  "Created": "2026-07-16T04:24:00.5419489Z",
+  "Updated": "2026-07-16T04:24:00.5419489Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

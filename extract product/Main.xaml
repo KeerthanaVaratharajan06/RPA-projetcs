@@ -1,0 +1,143 @@
+<Activity mc:Ignorable="sap sap2010" x:Class="Main" VisualBasic.Settings="{x:Null}" sap2010:WorkflowViewState.IdRef="ActivityBuilder_1" xmlns="http://schemas.microsoft.com/netfx/2009/xaml/activities" xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" xmlns:sap="http://schemas.microsoft.com/netfx/2009/xaml/activities/presentation" xmlns:sap2010="http://schemas.microsoft.com/netfx/2010/xaml/activities/presentation" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:sco="clr-namespace:System.Collections.ObjectModel;assembly=System.Private.CoreLib" xmlns:sd="clr-namespace:System.Drawing;assembly=System.Drawing.Common" xmlns:sd1="clr-namespace:System.Drawing;assembly=System.Drawing.Primitives" xmlns:sd2="clr-namespace:System.Data;assembly=System.Data.Common" xmlns:ui="http://schemas.uipath.com/workflow/activities" xmlns:uix="http://schemas.uipath.com/workflow/activities/uix" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <TextExpression.NamespacesForImplementation>
+    <sco:Collection x:TypeArguments="x:String">
+      <x:String>System.Activities</x:String>
+      <x:String>System.Activities.Statements</x:String>
+      <x:String>System.Activities.Expressions</x:String>
+      <x:String>System.Activities.Validation</x:String>
+      <x:String>System.Activities.XamlIntegration</x:String>
+      <x:String>Microsoft.VisualBasic</x:String>
+      <x:String>Microsoft.VisualBasic.Activities</x:String>
+      <x:String>System</x:String>
+      <x:String>System.Collections</x:String>
+      <x:String>System.Collections.Generic</x:String>
+      <x:String>System.Collections.ObjectModel</x:String>
+      <x:String>System.Data</x:String>
+      <x:String>System.Diagnostics</x:String>
+      <x:String>System.Drawing</x:String>
+      <x:String>System.IO</x:String>
+      <x:String>System.Linq</x:String>
+      <x:String>System.Net.Mail</x:String>
+      <x:String>System.Xml</x:String>
+      <x:String>System.Xml.Linq</x:String>
+      <x:String>UiPath.Core</x:String>
+      <x:String>UiPath.Core.Activities</x:String>
+      <x:String>System.Windows.Markup</x:String>
+      <x:String>GlobalVariablesNamespace</x:String>
+      <x:String>GlobalConstantsNamespace</x:String>
+      <x:String>System.Runtime.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Enums</x:String>
+      <x:String>UiPath.UIAutomationCore.Contracts</x:String>
+      <x:String>UiPath.UIAutomationNext.Models</x:String>
+      <x:String>UiPath.UIAutomationNext.Activities</x:String>
+      <x:String>UiPath.Shared.Activities</x:String>
+      <x:String>UiPath.Platform.ObjectLibrary</x:String>
+      <x:String>UiPath.Platform.SyncObjects</x:String>
+      <x:String>System.ComponentModel</x:String>
+      <x:String>System.Xml.Serialization</x:String>
+      <x:String>UiPath.UIAutomationNext.Models.ExtractData</x:String>
+      <x:String>System.Reflection</x:String>
+      <x:String>System.Linq.Expressions</x:String>
+    </sco:Collection>
+  </TextExpression.NamespacesForImplementation>
+  <TextExpression.ReferencesForImplementation>
+    <sco:Collection x:TypeArguments="AssemblyReference">
+      <AssemblyReference>Microsoft.VisualBasic</AssemblyReference>
+      <AssemblyReference>mscorlib</AssemblyReference>
+      <AssemblyReference>PresentationCore</AssemblyReference>
+      <AssemblyReference>PresentationFramework</AssemblyReference>
+      <AssemblyReference>System</AssemblyReference>
+      <AssemblyReference>System.Activities</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.TypeConverter</AssemblyReference>
+      <AssemblyReference>System.Core</AssemblyReference>
+      <AssemblyReference>System.Data</AssemblyReference>
+      <AssemblyReference>System.Data.Common</AssemblyReference>
+      <AssemblyReference>System.Data.DataSetExtensions</AssemblyReference>
+      <AssemblyReference>System.Drawing</AssemblyReference>
+      <AssemblyReference>System.Drawing.Common</AssemblyReference>
+      <AssemblyReference>System.Drawing.Primitives</AssemblyReference>
+      <AssemblyReference>System.Linq</AssemblyReference>
+      <AssemblyReference>System.Net.Mail</AssemblyReference>
+      <AssemblyReference>System.ObjectModel</AssemblyReference>
+      <AssemblyReference>System.Private.CoreLib</AssemblyReference>
+      <AssemblyReference>System.Xaml</AssemblyReference>
+      <AssemblyReference>System.Xml</AssemblyReference>
+      <AssemblyReference>System.Xml.Linq</AssemblyReference>
+      <AssemblyReference>UiPath.System.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.UiAutomation.Activities</AssemblyReference>
+      <AssemblyReference>WindowsBase</AssemblyReference>
+      <AssemblyReference>UiPath.Studio.Constants</AssemblyReference>
+      <AssemblyReference>System.Private.ServiceModel</AssemblyReference>
+      <AssemblyReference>System.Private.DataContractSerialization</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Formatters</AssemblyReference>
+      <AssemblyReference>System.Runtime.Serialization.Primitives</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationCore</AssemblyReference>
+      <AssemblyReference>UiPath.UIAutomationNext.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.OCR.Activities</AssemblyReference>
+      <AssemblyReference>UiPath.Platform</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.EventBasedAsync</AssemblyReference>
+      <AssemblyReference>System.ComponentModel</AssemblyReference>
+      <AssemblyReference>System.ComponentModel.Primitives</AssemblyReference>
+      <AssemblyReference>System.Private.Xml</AssemblyReference>
+      <AssemblyReference>System.Reflection.DispatchProxy</AssemblyReference>
+      <AssemblyReference>System.Reflection.TypeExtensions</AssemblyReference>
+      <AssemblyReference>System.Reflection.Metadata</AssemblyReference>
+      <AssemblyReference>System.Reflection.MetadataLoadContext</AssemblyReference>
+      <AssemblyReference>System.Console</AssemblyReference>
+      <AssemblyReference>System.Security.Permissions</AssemblyReference>
+      <AssemblyReference>System.Configuration.ConfigurationManager</AssemblyReference>
+      <AssemblyReference>System.Memory</AssemblyReference>
+      <AssemblyReference>System.Private.Uri</AssemblyReference>
+      <AssemblyReference>System.Data.SqlClient</AssemblyReference>
+      <AssemblyReference>System.Linq.Expressions</AssemblyReference>
+      <AssemblyReference>System.Collections</AssemblyReference>
+      <AssemblyReference>System.Linq.Async</AssemblyReference>
+      <AssemblyReference>System.Collections.NonGeneric</AssemblyReference>
+    </sco:Collection>
+  </TextExpression.ReferencesForImplementation>
+  <Sequence DisplayName="Main Sequence" sap:VirtualizedContainerService.HintSize="1006.8000000000001,646.4" sap2010:WorkflowViewState.IdRef="Sequence_2">
+    <Sequence.Variables>
+      <Variable x:TypeArguments="x:String" Name="out" />
+      <Variable x:TypeArguments="sd2:DataTable" Name="productdt" />
+    </Sequence.Variables>
+    <sap:WorkflowViewStateService.ViewState>
+      <scg:Dictionary x:TypeArguments="x:String, x:Object">
+        <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+      </scg:Dictionary>
+    </sap:WorkflowViewStateService.ViewState>
+    <uix:NApplicationCard AttachMode="ByInstance" DisplayName="Chrome Explore Top Laptop Brands at Discounte" HealingAgentBehavior="Job" sap:VirtualizedContainerService.HintSize="451.2,509.6" sap2010:WorkflowViewState.IdRef="NApplicationCard_1" InteractionMode="DebuggerApi" ScopeGuid="f600063a-23f9-491e-820a-a281654d807c" Version="V2">
+      <uix:NApplicationCard.Body>
+        <ActivityAction x:TypeArguments="x:Object">
+          <ActivityAction.Argument>
+            <DelegateInArgument x:TypeArguments="x:Object" Name="WSSessionData" />
+          </ActivityAction.Argument>
+          <Sequence DisplayName="Do" sap:VirtualizedContainerService.HintSize="449.6,306.4" sap2010:WorkflowViewState.IdRef="Sequence_1">
+            <sap:WorkflowViewStateService.ViewState>
+              <scg:Dictionary x:TypeArguments="x:String, x:Object">
+                <x:Boolean x:Key="IsExpanded">True</x:Boolean>
+              </scg:Dictionary>
+            </sap:WorkflowViewStateService.ViewState>
+            <uix:NExtractDataGeneric x:TypeArguments="sd2:DataTable" ContinueOnError="True" DisplayName="Extract Table Data 'DIV'" ExtractDataSettings="&lt;Table xmlns:xsi='http://www.w3.org/2001/XMLSchema-instance' xmlns:xsd='http://www.w3.org/2001/XMLSchema' Type='Structured' AddCvHeader='true' IsScrollEnabled='false'&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column0' Name='product name'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;true&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&#x9;&lt;Column xsi:type='DataColumn' ReferenceName='Column1' Name='price'&gt;&#xA;&#x9;&#x9;&lt;IsValidName&gt;true&lt;/IsValidName&gt;&#xA;&#x9;&#x9;&lt;ValidationErrorMessage /&gt;&#xA;&#x9;&#x9;&lt;IsExtra&gt;false&lt;/IsExtra&gt;&#xA;&#x9;&#x9;&lt;CanExtractSimilar&gt;false&lt;/CanExtractSimilar&gt;&#xA;&#x9;&#x9;&lt;Format xsi:type='TextColumnFormat' /&gt;&#xA;&#x9;&lt;/Column&gt;&#xA;&lt;/Table&gt;" ExtractMetadata="&lt;extract&gt;&lt;row exact='1'&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;/row&gt;&lt;column exact='1' name='Column0' attr='fulltext'&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='a' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;/column&gt;&lt;column exact='1' name='Column1' attr='fulltext'&gt;&lt;webctrl tag='div' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='div' idx='1' /&gt;&lt;webctrl tag='aside' idx='1' /&gt;&lt;webctrl tag='span' idx='1' /&gt;&lt;/column&gt;&lt;/extract&gt;" HealingAgentBehavior="SameAsCard" sap:VirtualizedContainerService.HintSize="416,142.4" sap2010:WorkflowViewState.IdRef="NExtractDataGeneric`1_1" LimitExtractionTo="None" MaximumResults="0" ScopeIdentifier="f600063a-23f9-491e-820a-a281654d807c" Version="V5">
+              <uix:NExtractDataGeneric.Target>
+                <uix:TargetAnchorable BrowserURL="https://www.adanione.com/csmia-mumbai-airport/duty-free/electronics/laptop?location=arrival&amp;c=laptop&amp;mp=200&amp;mxp=50000" ContentHash="ap3AKeX9kESkGNgUuRP_zw" DesignTimeRectangle="128, 419, 1663, 2122" ElementVisibilityArgument="Interactive" FullSelectorArgument="&lt;webctrl class='row' tag='DIV' /&gt;" Guid="0cffcdf9-e420-447d-aa4b-1f0dff5929be" InformativeScreenshot="c1c82b9ec42697c9e41c5ba1a22b2ed1.jpg" Reference="kkillvUk80K4lYv9i_rvYw/5cl-8lgyXES04pO2pY_kZQ" ScopeSelectorArgument="&lt;html app='chrome.exe' title='Explore Top Laptop Brands at Discounted Price at Mumbai Duty Free - Adani OneApp' /&gt;" SearchSteps="Selector" Version="V6" WaitForReadyArgument="Interactive" />
+              </uix:NExtractDataGeneric.Target>
+            </uix:NExtractDataGeneric>
+            <ui:OutputDataTable DataTable="[productdt]" DisplayName="Output Data Table as Text" sap:VirtualizedContainerService.HintSize="416,104" sap2010:WorkflowViewState.IdRef="OutputDataTable_1" Text="[out]" />
+          </Sequence>
+        </ActivityAction>
+      </uix:NApplicationCard.Body>
+      <uix:NApplicationCard.OCREngine>
+        <ActivityFunc x:TypeArguments="sd:Image, scg:IEnumerable(scg:KeyValuePair(sd1:Rectangle, x:String))">
+          <ActivityFunc.Argument>
+            <DelegateInArgument x:TypeArguments="sd:Image" Name="Image" />
+          </ActivityFunc.Argument>
+        </ActivityFunc>
+      </uix:NApplicationCard.OCREngine>
+      <uix:NApplicationCard.TargetApp>
+        <uix:TargetApp Area="-9, -9, 1938, 1038" BrowserType="Chrome" ContentHash="w8VB4_2C0k-j4zfLLZBXSA" IconBase64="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" InformativeScreenshot="bb9ef4823856977a649823046e21647d.jpg" Reference="kkillvUk80K4lYv9i_rvYw/pHD9eTyJw0ilKu8kYOrxxQ" Selector="&lt;html app='chrome.exe' title='Explore Top Laptop Brands at Discounted Price at Mumbai Duty Free - Adani OneApp' /&gt;" Url="https://www.adanione.com/csmia-mumbai-airport/duty-free/electronics/laptop?location=arrival&amp;c=laptop&amp;mp=200&amp;mxp=50000" Version="V3" />
+      </uix:NApplicationCard.TargetApp>
+    </uix:NApplicationCard>
+    <ui:MessageBox Caption="{x:Null}" ChosenButton="{x:Null}" AutoCloseAfter="00:00:00" DisplayName="Message Box" sap:VirtualizedContainerService.HintSize="451.2,113.6" sap2010:WorkflowViewState.IdRef="MessageBox_1" Text="[out]" />
+  </Sequence>
+</Activity>

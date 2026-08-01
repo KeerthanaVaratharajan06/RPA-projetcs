@@ -1,0 +1,12 @@
+﻿{
+  "Name": "Calculator",
+  "Type": "App",
+  "Id": "SDqRgQ-WuUCHSxBWdEmaaA",
+  "Reference": "IK_FbrjwjU2AuVvqaEH8cA/SDqRgQ-WuUCHSxBWdEmaaA",
+  "Created": "2026-07-16T04:27:55.7829616Z",
+  "Updated": "2026-07-16T04:27:55.7829616Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=26.10.0.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=26.4.0.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}

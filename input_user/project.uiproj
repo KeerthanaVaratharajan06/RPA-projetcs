@@ -1,0 +1,6 @@
+{
+  "Name": "input_user",
+  "ProjectType": "Process",
+  "Description": "Blank Process",
+  "MainFile": "Main.xaml"
+}
